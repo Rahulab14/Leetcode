@@ -164,6 +164,7 @@ Every star is a little motivation to keep solving! ❤️
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rahulab14/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/Rahulab14/Leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -171,6 +172,7 @@ Every star is a little motivation to keep solving! ❤️
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -187,6 +189,11 @@ Every star is a little motivation to keep solving! ❤️
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rahulab14/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Rahulab14/Leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
