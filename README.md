@@ -168,6 +168,7 @@ Every star is a little motivation to keep solving! ❤️
 | [0125-valid-palindrome](https://github.com/Rahulab14/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/Rahulab14/Leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0273-integer-to-english-words](https://github.com/Rahulab14/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Rahulab14/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -196,4 +197,12 @@ Every star is a little motivation to keep solving! ❤️
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0273-integer-to-english-words](https://github.com/Rahulab14/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0273-integer-to-english-words](https://github.com/Rahulab14/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
 <!---LeetCode Topics End-->
