@@ -1,6 +1,3 @@
-#include <cctype>
-using namespace std;
-
 class Solution {
 public:
     bool isPalindrome(string s) {
@@ -9,11 +6,14 @@ public:
 
         while (left < right) {
 
-            // Skip non-alphanumeric characters
-            while (left < right && !isalnum(s[left])) left++;
-            while (left < right && !isalnum(s[right])) right--;
+            while (left < right && !isalnum(s[left])) {
+                left++;
+            }
 
-            // Compare characters (case-insensitive)
+            while (left < right && !isalnum(s[right])) {
+                right--;
+            }
+
             if (tolower(s[left]) != tolower(s[right])) {
                 return false;
             }
