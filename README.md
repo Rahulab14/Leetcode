@@ -161,11 +161,13 @@ Every star is a little motivation to keep solving! ❤️
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Rahulab14/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0012-integer-to-roman](https://github.com/Rahulab14/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Rahulab14/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/Rahulab14/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
@@ -203,6 +205,7 @@ Every star is a little motivation to keep solving! ❤️
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Rahulab14/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0273-integer-to-english-words](https://github.com/Rahulab14/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
