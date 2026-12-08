@@ -157,6 +157,7 @@ Every star is a little motivation to keep solving! ❤️
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Rahulab14/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Rahulab14/Leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rahulab14/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Hash Table
@@ -198,6 +199,7 @@ Every star is a little motivation to keep solving! ❤️
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rahulab14/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Rahulab14/Leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0125-valid-palindrome](https://github.com/Rahulab14/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Rahulab14/Leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rahulab14/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
