@@ -159,6 +159,7 @@ Every star is a little motivation to keep solving! ❤️
 | [0014-longest-common-prefix](https://github.com/Rahulab14/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Rahulab14/Leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0139-word-break](https://github.com/Rahulab14/Leetcode/tree/main/0139-word-break/) | Medium |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rahulab14/Leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rahulab14/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Rahulab14/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 ## Hash Table
@@ -222,6 +223,7 @@ Every star is a little motivation to keep solving! ❤️
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rahulab14/Leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rahulab14/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
